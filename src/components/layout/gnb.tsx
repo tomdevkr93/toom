@@ -3,6 +3,7 @@ import Container from "./container";
 import ThemeToggle from "./theme-toggle";
 import { SiBlogger } from "react-icons/si";
 import Notifications from "./notifications";
+import UserAvatar from "./user-avatar";
 
 export default function Gnb() {
   return (
@@ -20,10 +21,12 @@ export default function Gnb() {
             <li>
               <ThemeToggle />
             </li>
-            <li className="cursor-pointer flex items-center">
+            <li className="flex items-center">
               <Notifications />
             </li>
-            <li>UserMenu</li>
+            <li>
+              <UserAvatar />
+            </li>
           </ul>
         </div>
       </Container>
